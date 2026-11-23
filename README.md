@@ -1,32 +1,26 @@
-Hi, I'm Serg 👋
+# Serg Markovich
 
-**DevOps / Platform Engineer · Stuttgart, Germany · serg-markovich.de**
+**Principal DevOps Architect & Tech Founder · Stuttgart, Germany · [serg-markovich.de](https://serg-markovich.de)**
 
-## What I do
+I design sovereign cloud infrastructure, lead product engineering teams, and build automation tools without vendor lock-in. My work focuses on European infrastructure standards, system reliability, and pragmatic engineering for B2B companies.
 
-I build and operate infrastructure. Linux servers, Docker stacks, CI/CD pipelines, automation.
+## Ventures & Practice
 
-In 2025 I deployed a self-hosted 14-service Supabase stack on a Hetzner VPS for a production healthcare platform — Kong API gateway, GoTrue auth, PostgREST, Realtime, Storage, Edge Functions, Supavisor, Caddy, Vector. Zero-downtime migration from Supabase Cloud.
+* **[Eigenstack](https://eigenstack.de)** — Sovereign EU cloud architecture, Linux hardening, and automated infrastructure migrations (Hetzner, IaC, self-hosted data stacks) for B2B companies.
+* **[WirkCode](https://wirkco.de)** — Hybrid product engineering combining German contractual security and architectural oversight with senior engineering teams to deliver MVPs and scalable SaaS platforms.
 
-Before that: 700+ live web properties, team of up to 20, full server stack ownership (2017–2024).
+## Core Stack
 
-Currently: building self-hosted infrastructure projects, open to DevOps / Platform Engineer roles in Germany.
+* **Infrastructure & Cloud:** Linux (Ubuntu/Debian), Hetzner Cloud, Terraform, Ansible, systemd
+* **Containers & Networking:** Docker, Docker Compose, Caddy, Nginx, Traefik, WireGuard
+* **Data & CI/CD:** PostgreSQL, Self-Hosted Supabase, GitHub Actions, Python, Bash
 
-## Pinned repos ↓
+## Open Source
 
-Start with **local-whisper-obsidian** — an offline voice-to-note pipeline running faster-whisper on CPU, no cloud, no API keys.
-
-## Stack
-
-Linux (Ubuntu/Debian) · Docker & Docker Compose · Ansible · GitHub Actions
-PostgreSQL · Supabase (self-hosted) · Nginx / Caddy / Traefik
-Bash · Python · systemd · Prometheus / Grafana (in progress)
-Hetzner Cloud · Kubernetes (K3s/Minikube, local)
+Browse my public repositories below for modular infrastructure blueprints, workstation automation, and local privacy-first utilities. Open to technical discussions, architecture reviews, and open-source collaboration.
 
 ## Contact
 
-- Email: [me@serg-markovich.de](mailto:me@serg-markovich.de)
-- LinkedIn: [linkedin.com/in/serg-markovich](https://linkedin.com/in/serg-markovich)
-- Website: [serg-markovich.de](https://serg-markovich.de)
-
-Available for DevOps / Platform / Infrastructure Engineer roles in Germany — Stuttgart area or remote EU.
+* **Website:** [serg-markovich.de](https://serg-markovich.de)
+* **Email:** [hallo@serg-markovich.de](mailto:hallo@serg-markovich.de)
+* **LinkedIn:** [linkedin.com/in/serg-markovich](https://linkedin.com/in/serg-markovich)
